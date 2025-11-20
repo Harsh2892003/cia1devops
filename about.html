@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About — MySite</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">MySite</a>
+        <button id="nav-toggle-2" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <nav id="main-nav-2" class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container main">
+      <h1>About This Demo</h1>
+      <p>This small site demonstrates separate files for separate pages, shared CSS, and a tiny JS file for interaction.</p>
+
+      <section>
+        <h2>What you'll find</h2>
+        <ul>
+          <li>Separate HTML pages: <code>index.html</code>, <code>about.html</code>, <code>contact.html</code>.</li>
+          <li>Shared stylesheet: <code>styles.css</code>.</li>
+          <li>Simple script: <code>script.js</code> for nav and form helper code.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year-2"></span> MySite</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

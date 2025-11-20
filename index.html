@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple Multi-Page Site — Home</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">MySite</a>
+        <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <nav id="main-nav" class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container main">
+      <h1>Welcome to My Simple Site</h1>
+      <p>This is a minimal multi-page front-end example. Use the navigation to open other pages.</p>
+
+      <section class="cards">
+        <article class="card">
+          <h2>About</h2>
+          <p>Learn a bit about this demo and how the pages are organized.</p>
+          <p><a href="about.html" class="btn">Read more</a></p>
+        </article>
+        <article class="card">
+          <h2>Contact</h2>
+          <p>Open the contact page to see a simple form with light validation.</p>
+          <p><a href="contact.html" class="btn">Get in touch</a></p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> MySite — Simple multi-page demo</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
